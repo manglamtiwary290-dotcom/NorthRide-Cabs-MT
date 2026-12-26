@@ -1,25 +1,36 @@
 ﻿node_modules/
-
 .env
 .env.*
 !.env.example
-
 *.sqlite
 *.sqlite3
 *.db
-*-wal
+server-backup.js
+northride-backup.sqlite
+package-before-audit-fix.json
+package-lock-before-audit-fix.json
+
+# SQLite database and temporary files
+*.sqlite
+*.sqlite3
+*.db
 *-shm
-*.backup
-*.backup-*
-*.bak
-*.before-*
+*-wal
 
-server.js.backup*
-package*.before-*
-
-sessions.sqlite
+# Local audit reports and backup files
 audit-report.json
 audit-fix-plan.json
+audit-dry-run.json
+package.json.before-*
+package-lock.json.before-*
 
-.DS_Store
-Thumbs.db
+*.bak
+*.backup
+*.backup-*
+*-backup*
+*-code.txt
+*-section.txt
+admin-readable.txt
+*.before-*
+*.after-*
+backups/
